@@ -8,7 +8,7 @@
 // :REV:1.0
 // :WORLD:Second Life
 // :DESCRIPTION:
-// These scripts are  licensed under the GPL and are not to be sold.  Objects created with them may be under any license. This script is open source and is not for sale.  This first script is the child prim script. Any prims you want to move must have one of these scripts.    Instructions are online ain my Blue Whale Project at http://secondlife.mitsi.com/Secondlife/Code/fish/
+// These scripts are  licensed under the GPL and are not to be sold.  Objects created with them may be under any license. This script is open source and is not for sale.  This first script is the child prim script. Any prims you want to move must have one of these scripts.    Instructions are online ain my Blue Whale Project at https://outworldz.com/Secondlife/Code/fish/
 // :CODE:
 // Open source, GPL license.
 // Do not remove the header, do not sell this script.

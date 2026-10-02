@@ -414,7 +414,7 @@ state moving
             atimer = 3600;
         
         else if (msg =="Ferd")
-            llLoadURL(llGetOwner(),"More Info at our web site","http://secondlife.mitsi.com");
+            llLoadURL(llGetOwner(),"More Info at our web site","https://outworldz.com");
 
         llOwnerSay("Flight range is " + (string) roam_range + " meters. ");
         if (atimer)

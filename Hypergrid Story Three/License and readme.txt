@@ -1,6 +1,6 @@
 Come visit us on the hypergrid at www.outworldz.com:9000
 
-By Ferd Frederix -from the Free Script Library at http://www.outworldz.com
+By Ferd Frederix -from the Free Script Library at http://outworldz.com
 
 LICENSE:
 

@@ -8,7 +8,7 @@
 // :REV:1.0
 // :WORLD:Second Life
 // :DESCRIPTION:
-// The Single prim animator script Instructions are at http://secondlife.mitsi.com/secondlife/Posts/Prim-Animator// A newer script is at <a href="http://www.outworldz.com/secondlife/posts/prim-compiler/">http://www.outworldz.com/secondlife/posts/prim-compiler/</a>
+// The Single prim animator script Instructions are at https://outworldz.com/secondlife/Posts/Prim-Animator// A newer script is at <a href="http://www.outworldz.com/secondlife/posts/prim-compiler/">http://www.outworldz.com/secondlife/posts/prim-compiler/</a>
 // :CODE:
 // One Script Prim Animation 
 // ( rev1.1) add llTextBox 
@@ -458,7 +458,7 @@ default
             }
             else if (message == "Help")
             {
-                llLoadURL(llGetOwner(),"View online help", "http://secondlife.mitsi.com/secondlife/Posts/Prim-Animator");
+                llLoadURL(llGetOwner(),"View online help", "https://outworldz.com/secondlife/Posts/Prim-Animator");
             }
             else if (wantname)
             {

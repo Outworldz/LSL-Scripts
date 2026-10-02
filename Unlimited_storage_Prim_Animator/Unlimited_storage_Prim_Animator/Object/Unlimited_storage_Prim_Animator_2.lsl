@@ -95,7 +95,7 @@ StartPublishing ()
     }
 
     //Debug( "Saving Size:" + (string) llGetScale());
-    url = "http://secondlife.mitsi.com/cgi/animate.plx?Type=";
+    url = "https://outworldz.com/cgi/animate.plx?Type=";
     url += save;
     url += "&Name=" + llEscapeURL(MyName) + "&Password=" + llEscapeURL(MyPassword);
     url += "&Delete=";
@@ -122,7 +122,7 @@ Put()
         rotation rprimRot   = llList2Rot    (db,    datum+3) ;
         vector  vprimSize   = llList2Vector (db,    datum+4);
 
-        string url = "http://secondlife.mitsi.com/cgi/animate.plx?Type=Save&Name=" + llEscapeURL(MyName) + "&Password=" + llEscapeURL(MyPassword);
+        string url = "https://outworldz.com/cgi/animate.plx?Type=Save&Name=" + llEscapeURL(MyName) + "&Password=" + llEscapeURL(MyPassword);
         url += "&aniName="  + llEscapeURL(sAniName);
         url += "&PrimNum="  + (string) fprimNum;
         url += "&Pos="      + (string) vprimPos;

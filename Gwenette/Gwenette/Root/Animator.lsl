@@ -485,7 +485,7 @@ default
             }
             else if (message == "Help")
             {
-                llLoadURL(llGetOwner(),"View online help", "http://secondlife.mitsi.com/secondlife/Posts/Prim-Animator");
+                llLoadURL(llGetOwner(),"View online help", "https://outworldz.com/secondlife/Posts/Prim-Animator");
             }
             else if (wantname)
             {

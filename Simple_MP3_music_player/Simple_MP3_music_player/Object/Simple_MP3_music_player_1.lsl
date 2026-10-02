@@ -33,7 +33,7 @@ play(string url)
         return;
    }
 
-string html = "<html><head><script src=\"http://secondlife.mitsi.com/cgi/audio-player/audio-player.js\"></script><script>AudioPlayer.setup(\"http://secondlife.mitsi.com/cgi/audio-player/player.swf\", {width:290});</script></head><body><p id=\"a\"></p><script>AudioPlayer.embed(\"a\",{soundFile: \""
+string html = "<html><head><script src=\"https://outworldz.com/cgi/audio-player/audio-player.js\"></script><script>AudioPlayer.setup(\"https://outworldz.com/cgi/audio-player/player.swf\", {width:290});</script></head><body><p id=\"a\"></p><script>AudioPlayer.embed(\"a\",{soundFile: \""
     + url + "\",autostart:\"yes\",loop:\"yes\"});</script></body></html>";
         
 

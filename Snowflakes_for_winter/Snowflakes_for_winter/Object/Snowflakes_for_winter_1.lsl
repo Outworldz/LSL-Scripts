@@ -8,7 +8,7 @@
 // :REV:1.0
 // :WORLD:Second Life
 // :DESCRIPTION:
-// Use this image for the particle <img src="http://secondlife.mitsi.com/images/snow_flake_particle_01.png">
+// Use this image for the particle <img src="https://outworldz.com/images/snow_flake_particle_01.png">
 // :CODE:
 default
 {

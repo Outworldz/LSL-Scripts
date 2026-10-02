@@ -10,7 +10,7 @@
 // :DESCRIPTION:
 // The free Sim Neighbor database requires updates from either the Ferd Free Translator, a bot that visits weekly or so, or this script.  You can view who your neighbors are and update the db by putting this script into a prim on your land.  If you carry the prim to your detected neighbor, you can update the db with their data.  This flushes older IP addresses from the system
 // :CODE:
-string url = "http://secondlife.mitsi.com/cgi/llsims.plx?type=report";
+string url = "https://outworldz.com/cgi/llsims.plx?type=report";
 default
 {
     state_entry()

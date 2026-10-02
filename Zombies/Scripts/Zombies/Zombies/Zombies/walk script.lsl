@@ -121,7 +121,7 @@
         }
         else if (msg == "Help")
         {
-            llLoadURL(Owner,"Click for Help", "http://secondlife.mitsi.com/Secondlife/Posts/Prim-Animator");
+            llLoadURL(Owner,"Click for Help", "https://outworldz.com/Secondlife/Posts/Prim-Animator");
             llListenRemove(listener);
         }
         else

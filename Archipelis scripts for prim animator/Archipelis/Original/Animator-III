@@ -318,7 +318,7 @@ MakeMenu2()
 
 FetchNext()
 {
-    string url = "http://secondlife.mitsi.com/cgi/animate.plx?Type=Load&Count=" + (string) countLoaded + "&Name=" + llEscapeURL(MyName) + "&Password=" + llEscapeURL(MyPassword);
+    string url = "https://outworldz.com/cgi/animate.plx?Type=Load&Count=" + (string) countLoaded + "&Name=" + llEscapeURL(MyName) + "&Password=" + llEscapeURL(MyPassword);
     Debug(url);
 
     kHttpRequestID = llHTTPRequest(url, [], "");
@@ -467,7 +467,7 @@ default
         }
         else if (message == "Help")
         {
-            llLoadURL(llGetOwner(),"View online help", "http://secondlife.mitsi.com/secondlife/Posts/Prim-Animator-DB");
+            llLoadURL(llGetOwner(),"View online help", "https://outworldz.com/secondlife/Posts/Prim-Animator-DB");
         }
         else if (iWantNameFlag)
         {

@@ -10,7 +10,7 @@
 // :DESCRIPTION:
 // Bug Legs script
 // :CODE:
-//Put any texture converted by gif_2_SL_animation_v0.6.exe into a prim with this script to get it to play back automatically as a movie.  You can get the GIF 2 SL executable at http://secondlife.mitsi.com/download/
+//Put any texture converted by gif_2_SL_animation_v0.6.exe into a prim with this script to get it to play back automatically as a movie.  You can get the GIF 2 SL executable at https://outworldz.com/download/
 //
 
 // Downloaded from : http://www.outworldz.com/cgi/freescripts.plx?ID=1594

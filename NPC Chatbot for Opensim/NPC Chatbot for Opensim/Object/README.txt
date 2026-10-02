@@ -55,5 +55,5 @@ This NPC uses the All-In-One NPC controller.  So it has a Route notecard.   In t
 This causes my little fairy chatbot "Tinker@www.outworldz.com" to appear 1/5 meter above the prim, walk 8 to the left, and stop.   Any animatons the fairy plays after that is based on her emotional states from the chatbot.
 
 You can have your NPC do whatever you want, like walk around, drive a car, etc.
-More info on this is at http://www.outworldz.com/opensim/posts/npc/
+More info on this is at http://outworldz.com/opensim/posts/npc/
 

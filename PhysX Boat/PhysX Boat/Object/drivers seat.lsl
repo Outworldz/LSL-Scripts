@@ -1,12 +1,12 @@
-// :SHOW:
+// :SHOW:1
 // :CATEGORY:Boat
 // :NAME:PhysX Boat
 // :AUTHOR:Ferd Frederix
 // :KEYWORDS:boat vehicle physics PhysX waves DreamGrid
 // :CREATED:2026-12-25 09:10:37
-// :EDITED:
-// :ID:
-// :NUM:
+// :EDITED:2026-12-25  09:12:15
+// :ID:1185
+// :NUM:2149
 // :REV:1
 // :WORLD:OpenSim
 // :DESCRIPTION:

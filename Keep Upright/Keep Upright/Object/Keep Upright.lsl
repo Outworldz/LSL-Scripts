@@ -1,12 +1,12 @@
-// :SHOW:
+// :SHOW:1
 // :CATEGORY:Physics
 // :NAME:Keep Upright
 // :AUTHOR:Ferd Frederix
 // :KEYWORDS:physics upright float flip buoy boat DreamGrid
 // :CREATED:2026-12-25 08:34:34
-// :EDITED:2026-12-25 09:06:38
-// :ID:
-// :NUM:
+// :EDITED:2026-12-25  09:12:11
+// :ID:1184
+// :NUM:2147
 // :REV:1
 // :WORLD:Second Life, OpenSim
 // :DESCRIPTION:

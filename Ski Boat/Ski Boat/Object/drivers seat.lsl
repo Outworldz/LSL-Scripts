@@ -1,12 +1,12 @@
-// :SHOW:
+// :SHOW:1
 // :CATEGORY:Boat
 // :NAME:Ski Boat
 // :AUTHOR:Ferd Frederix
 // :KEYWORDS:boat ski water ski tow rope HUD vehicle physics PhysX DreamGrid
 // :CREATED:2026-12-24 18:02:16
-// :EDITED:
-// :ID:
-// :NUM:
+// :EDITED:2026-12-25  09:12:17
+// :ID:1187
+// :NUM:2152
 // :REV:1
 // :WORLD:OpenSim
 // :DESCRIPTION:

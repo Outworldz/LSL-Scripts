@@ -1,12 +1,12 @@
-// :SHOW:
+// :SHOW:1
 // :CATEGORY:Environment
 // :NAME:Region Environment Setter
 // :AUTHOR:Ferd Frederix
 // :KEYWORDS:EEP environment windlight sky day cycle region estate DreamGrid
 // :CREATED:2026-12-24 15:03:15
-// :EDITED:2026-12-25 09:06:38
-// :ID:
-// :NUM:
+// :EDITED:2026-12-25  09:12:15
+// :ID:1186
+// :NUM:2150
 // :REV:1
 // :WORLD:OpenSim
 // :DESCRIPTION:

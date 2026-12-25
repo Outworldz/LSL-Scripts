@@ -4,7 +4,7 @@
 // :AUTHOR:Ferd Frederix
 // :KEYWORDS:bridge plank rezzer self-repairing DreamGrid
 // :CREATED:2026-12-21 00:20:45
-// :EDITED:2026-12-25  09:12:09
+// :EDITED:2026-12-25  09:16:03
 // :ID:1153
 // :NUM:2054
 // :REV:1
@@ -63,7 +63,7 @@ integer PLANK_CHANNEL = -7751205;   // Plank 1 tells the other planks to go away
 // makes a big plank weigh hundreds of kg, too heavy for wind to move. Lower = lighter planks that sway more
 // in wind, but also bounce more under avatars. 0 = leave the planks as they are.
 // (All four numbers in the material list are the density: OpenSim and SL read them in a different order.)
-float   PLANK_DENSITY = 0.0;      // 0: Fred sets the density on the plank before packing it (150 tested 2026-12-21)
+float   PLANK_DENSITY = 0.0;      // 0: set the density on the plank before packing it (150 tested 2026-12-21)
 integer DEBUG = FALSE;           // TRUE: each plank says what it does with its name, in owner chat
 
 Debug(string msg)
@@ -74,7 +74,7 @@ Debug(string msg)
 // How the bridge hangs. Keep these the same as in the Rope Bridge builder script.
 list HANG = [
     PHYSX_SLACK, 0.05,           // metres each gap may open
-    PHYSX_SWING, 10.0,           // degrees each plank may bend against the next (Fred: more lets planks tip over)
+    PHYSX_SWING, 10.0,           // degrees each plank may bend against the next (more lets planks tip over)
     PHYSX_SWAY,  30.0            // degrees the whole bridge may swing sideways
 ];
 

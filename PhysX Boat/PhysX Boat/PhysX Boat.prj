@@ -1,0 +1,8 @@
+<Project name="PhysX Boat" guid="F5A3C23B-E969-4550-B29A-0CCD6D54221E">
+	<Object name="Object" guid="3970E004-1307-4FC7-B45A-E6B3FD37D835" active="true">
+		<Script name="PhysXBoat.lsl" guid="19EC343D-43CD-49E9-BC2F-BC28B0985561">
+		</Script>
+		<Script name="drivers seat.lsl" guid="3B433B62-CB65-4273-AC01-1ABA2CFA458A">
+		</Script>
+	</Object>
+</Project>

@@ -1,0 +1,20 @@
+<Project name="Breakable Castle and Cannon" guid="8265947D-5779-4B7B-A6C4-C2BD1EA9F6EB">
+	<Object name="Object" guid="9D72410D-C2AE-4AB6-BA81-718FE46D0AFC" active="true">
+		<Script name="Cannon.lsl" guid="EBE7DA78-6208-4301-8975-DCC64944D1CE">
+		</Script>
+		<Script name="Cannonball.lsl" guid="C12F7188-175F-4D71-A89D-79B464C2C931">
+		</Script>
+		<Script name="CastleBlock.lsl" guid="719CCAB5-A1F8-4DDB-9D68-05060DAF1D19">
+		</Script>
+		<Script name="CastleBuilder.lsl" guid="499F29C9-3F91-43CA-95D8-2563BF0AF323">
+		</Script>
+		<Script name="CastleRezzer.lsl" guid="2D9CBD52-4A6E-436D-BDEA-C8D96D369BED">
+		</Script>
+		<Notecard name="Castle_HowTo.txt" guid="70E451D3-DF8E-4346-9C46-A57A045DE005">
+		</Notecard>
+		<Script name="CannonBase.lsl" guid="444B78B8-10E5-4220-ADE4-BBE0AD8DE712">
+		</Script>
+		<Script name="CastleSensor.lsl" guid="B9B0F70D-D71F-4147-8A93-F24C0FCF35FB">
+		</Script>
+	</Object>
+</Project>

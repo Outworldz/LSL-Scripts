@@ -1,0 +1,6 @@
+<Project name="Region Environment Setter" guid="C5CFAEC1-0D2F-4CA6-94CD-AFEFA5FF12FE">
+	<Object name="Object" guid="FCA61D04-1C43-4E4A-B9B2-8BAE76EE5780" active="true">
+		<Script name="Region Environment Setter.lsl" guid="496DFE31-B537-4154-9FA2-8A98CDECDEFB">
+		</Script>
+	</Object>
+</Project>

@@ -1,0 +1,6 @@
+<Project name="Keep Upright" guid="87E66550-7DCC-4CC6-9161-6F2EE1A7ECB1">
+	<Object name="Object" guid="E821B418-1692-43CB-89C9-C4789F4E3C66" active="true">
+		<Script name="Keep Upright.lsl" guid="B4D7C945-A5E7-4588-84C6-085CF563B25A">
+		</Script>
+	</Object>
+</Project>

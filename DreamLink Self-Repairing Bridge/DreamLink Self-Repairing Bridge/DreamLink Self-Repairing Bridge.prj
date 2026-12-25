@@ -1,0 +1,8 @@
+<Project name="DreamLink Self-Repairing Bridge" guid="2E04A9A0-AF42-42E4-9FF0-5905A7C72BE1">
+	<Object name="Object" guid="A98E4BA3-6AB4-4799-A01E-26660ECB652B" active="true">
+		<Script name="Dreamlink_Bridge_Plank.lsl" guid="88190E34-593C-4E02-BDFB-D0A566F0D046">
+		</Script>
+		<Script name="DreamLink_Rezzer.lsl" guid="E7876B29-D310-43AE-9CA3-6F9A460781FD">
+		</Script>
+	</Object>
+</Project>

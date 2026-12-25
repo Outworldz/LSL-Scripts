@@ -1,0 +1,18 @@
+<Project name="Ski Boat" guid="D43C1233-33A7-416C-8365-4D818FD12672">
+	<Object name="Object" guid="6E61992A-1E91-4D76-8C64-DBCFF08DDAF7" active="true">
+		<Script name="boat.lsl" guid="AE9BA758-5379-49A4-8756-182FAAB09BA3">
+		</Script>
+		<Script name="drivers seat.lsl" guid="05D2E2A2-21D4-4D94-A3E7-154F9496ACF5">
+		</Script>
+		<Script name="handle.lsl" guid="8D9084D8-E8DC-4C88-A1D1-7AC5572D4CA0">
+		</Script>
+		<Script name="ski hud.lsl" guid="68902112-97B9-4AB4-93F1-A013749DCC28">
+		</Script>
+		<Script name="ski menu.lsl" guid="03D30508-5572-4F84-B6E2-5F5B914A2215">
+		</Script>
+		<Script name="ski rope from boat.lsl" guid="5798102B-ED9E-4F09-80EB-A0463B79A50C">
+		</Script>
+		<Script name="skiplatform.lsl" guid="DF09E42A-4796-4FE2-B24F-3CD61BB9B060">
+		</Script>
+	</Object>
+</Project>

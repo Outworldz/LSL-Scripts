@@ -1,0 +1,193 @@
+// :SHOW:1
+// :CATEGORY:Games
+// :NAME:Breakable Castle and Cannon
+// :AUTHOR:Ferd Frederix
+// :KEYWORDS:castle cannon physics PhysX breakable DreamGrid
+// :CREATED:2026-12-21 18:44:14
+// :EDITED:
+// :ID:1150
+// :NUM:2049
+// :REV:1
+// :WORLD:OpenSim
+// :DESCRIPTION:
+// A breakable castle tower of 125 linked stone blocks and a cannon that shoots it down.
+// CastleBuilder builds the tower; hard hits knock blocks loose. Cannon has Up/Down/Left/Right/Fire!/Build menu.
+// CastleRezzer rebuilds a finished castle in seconds. Needs a physics engine such as PhysX. See Castle_HowTo.
+// :CODE:
+BREAKABLE CASTLE TOWER AND CANNON - how to build and use
+DreamGrid, 2026-12-21
+
+What you get
+- A tower of stone blocks on a 3 x 3 m base: walls 2 x 2 m and 3 m tall, a
+  3 x 3 m floor on top, two rows of blocks round the floor, and a row of
+  battlements (every other block left out).
+- 125 blocks plus the base, all linked to the base. A hard hit knocks loose
+  the blocks near the hit. A harder hit makes a bigger hole.
+- A cannon. Touch it for a menu: Up, Down, Left, Right, Fire!, Build.
+  Build clears the castle (linked and loose blocks) and builds it again.
+
+The scripts (all in OutworldzFiles\SCRIPTS\Breakable Castle)
+- CastleBuilder.lsl  - in the base. Builds, breaks and rebuilds the castle.
+- CastleBlock.lsl    - in the "Block" object. One copy in every block.
+- Cannon.lsl         - in the cannon barrel (simple cannon, step 4).
+- CannonBase.lsl     - in the root of a cannon made of several prims (step 4b).
+- Cannonball.lsl     - in the "Cannonball" object.
+- CastleRezzer.lsl   - optional, in a second base: rebuilds in a second or two
+                       by rezzing a whole finished castle (see step 6).
+
+Use a region with PhysX (or another physics engine). The castle stands still
+until it is hit; only loose blocks and cannonballs are physical.
+
+
+1. MAKE THE BLOCK
+- Rez a box. Any size: the builder sizes every block itself.
+- Give it a stone texture if you like.
+- Optional: put a particle texture named "Debris" in it. Every hit throws a
+  burst of chips with it (without one, the plain particle is used).
+- Name it: Block
+- Put CastleBlock.lsl in it.
+- Take it into your inventory.
+
+2. MAKE THE BASE
+- Rez a box. Size 3 x 3 x 0.2 m. Name it "Castle base".
+- Put in it: the Block object from step 1, then CastleBuilder.lsl.
+- No permission dialog: the scripts link with OSSL (osForceCreateLink and
+  osForceBreakLink). You must be the estate owner or manager, or own the
+  parcel. Elsewhere, set USE_OSSL = FALSE in CastleBuilder.lsl; then a dialog
+  asks to link and delink, and you answer Yes.
+- Touch the base. The castle builds itself, block by block.
+  It takes about 2 1/2 minutes (OpenSim waits 1 second after every link).
+  Chat says "Castle built: 125 blocks." when it is done.
+
+2b. MAKE A WALL (optional)
+- Same as step 2, with two changes: make the base 4 x 0.5 x 0.2 m, and name
+  it "Castle wall". Any name with "wall" in it builds a wall, not a tower.
+- Put the same Block object and the same CastleBuilder.lsl in it. Touch it.
+- You get a wall 4 m wide, 2 m tall and one block thick: 32 blocks, built in
+  about 35 seconds. It runs along the long side of the base.
+- It breaks and rebuilds just like the tower. Turn the base before you build
+  to turn the wall.
+
+
+3. MAKE THE CANNONBALL
+- Rez a sphere, 0.4 x 0.4 x 0.4 m. Make it dark grey or black.
+- Name it: Cannonball
+- Put Cannonball.lsl in it.
+- Take it into your inventory.
+  (Rezzed by hand it just sits there. Only a cannon makes it fly.)
+
+4. MAKE THE CANNON
+- Rez a cylinder, about 0.4 x 0.4 x 1.5 m. That is the barrel.
+  Leave it as a plain cylinder: the script uses its long axis.
+- Name it "Cannon".
+- Put in it: the Cannonball object from step 3, then Cannon.lsl.
+- Optional: put a bang sound in it. It plays on every shot.
+- Optional: put particle textures named "Flame" and "Smoke" in it. Every shot
+  shows a flash of flame, then a cloud of smoke, at the muzzle (without them,
+  the plain particle is used).
+- Optional: build a carriage (wheels, a box) and link the barrel to it as a
+  child prim. Only the barrel turns; the carriage stays put. Then "Left" and
+  "Right" turn relative to the carriage.
+- Place it 10-20 m from the castle.
+
+4b. A CANNON WITH A BASE (instead of step 4)
+One script in the root prim. Left and Right turn the whole cannon. Up and Down
+tilt only the barrel. Forward and Back move the whole cannon half a meter the
+way it faces. Wheels and supports turn with the base.
+- Link the parts. The base is the root: select it LAST when you link.
+- Name the barrel prim: barrel. It can be a prim or a mesh.
+- Set the barrel about level.
+- Put in the ROOT: the Cannonball object from step 3, then CannonBase.lsl.
+  A sound and the "Flame" and "Smoke" textures go in the root too.
+- Take Cannon.lsl out of the barrel if it is there, or it opens its own menu.
+- Once only: stand in front of the cannon, where it should shoot. Touch it and
+  press [Set front]. Then step aside. The cannon keeps it in the root prim's
+  description and loads it again after a region restart. Leave that text alone.
+- Shoots the wrong way? Stand in the right place and press [Set front] again.
+- Optional: link a small transparent prim named: muzzle. The script moves it to
+  the end of the barrel, and the flame and smoke come out of it. A mesh barrel
+  usually needs this to show flame and smoke.
+
+5. PLAY
+- Touch the cannon. A menu opens:
+    [Build] [Up]   [Fire!]
+    [Left]  [Down] [Right]
+- Each press turns the barrel 5 degrees. Up goes up to 60 degrees, Down to
+  10 degrees below level.
+- Fire! shoots a cannonball (one a second at most). Balls are temporary and
+  delete themselves after 15 seconds.
+- Build: every castle you own in this region clears and rebuilds.
+  The owner can also touch the base to rebuild.
+- Owner touch on a block = a kick. Handy to test breaking without the cannon.
+
+
+6. FAST REBUILD (optional): CastleRezzer
+Building block by block takes 2 1/2 minutes. A rezzer puts a whole castle
+back in a second or two.
+- Build a castle with steps 1-2. Do not break it.
+- Take the whole castle (its base and all) into your inventory.
+  Name it: Castle
+- Make a new base, 3 x 3 x 0.2 m. Put in it: the Castle object, then
+  CastleRezzer.lsl.
+- Touch the new base, or press Build on the cannon. A castle appears on top
+  of the new base.
+- No dialog with USE_OSSL = TRUE (the default). With USE_OSSL = FALSE, the
+  new castle asks for link permission after every rebuild, because OpenSim
+  forgets script permissions every time an object is rezzed. Until you answer
+  Yes, that castle cannot break.
+- Build removes the old castle first: its linked blocks and its loose ones.
+- CAUTION: if you also keep a block-by-block base (step 2) in the region,
+  Build rebuilds that one too.
+- OFFSET in CastleRezzer.lsl is where the castle's base goes, measured from
+  the rezzer's centre. <0,0,0.2> sets a 0.2 m castle base on top of a 0.2 m
+  rezzer.
+
+
+TUNING (change the numbers at the top of each script)
+
+CastleBuilder.lsl
+- BREAK_MOMENTUM 300   How hard a hit must be to break blocks (mass x speed).
+                       A walking avatar is about 100-250, running 300-500.
+                       A cannonball (0.4 m, density 3000, 20 m/s) is about 2000.
+- RADIUS 1.0           Hole size, in metres, for a hit of exactly BREAK_MOMENTUM.
+                       Harder hits make bigger holes, up to MAX_RADIUS 3.0.
+- REPORT TRUE          Chat tells the owner how hard each hit was. Use it to
+                       set BREAK_MOMENTUM, then turn it off (FALSE).
+- WALL 4.0, WALL_ROWS 4   Width in metres and height in blocks of a wall
+                       (a base with "wall" in its name).
+- SIZE, TOWER, HEIGHT, TOP, TOP_ROWS   The shape. More blocks = slower build
+                       (about 1.1 s each). Keep the total under about 250.
+
+CastleBlock.lsl
+- PUSH 4, SCATTER 1.5  How hard and how wide loose blocks fly.
+- LIFETIME 30          Seconds before a loose block deletes itself (0 = keep).
+- CHIP_COLOR           Colour of the debris chips.
+
+Cannon.lsl and CannonBase.lsl
+- SPEED 20             Ball speed. Faster than about 25 m/s, a ball can pass
+                       straight through a 0.5 m block without hitting it.
+- STEP 5               Degrees per press.
+- OWNER_BUILD_ONLY     TRUE = only you can press Build.
+
+Cannonball.lsl
+- BALL_DENSITY 3000    Heavier ball = harder hit.
+- LIFE 15              Seconds before the ball is deleted.
+
+CHANNEL -771234 must be the same in CastleBuilder, CastleBlock and Cannon.
+Change it in all three to keep two sets of castles and cannons apart.
+
+
+IF SOMETHING GOES WRONG
+- "Build stopped at block N": nothing rezzed for 15 s. The parcel is full,
+  or you have no right to rez there. Touch the base to try again.
+- Script error "osForceCreateLink permission denied" (or BreakLink): you are
+  not estate owner/manager or parcel owner here. Set USE_OSSL = FALSE.
+- "Cannot break: no permission" (USE_OSSL = FALSE only): answer Yes on the
+  dialog, or touch the base.
+- Nothing happens on a hit: turn REPORT on and look at the momentum in chat.
+  If no lines appear at all, the hit was not seen: slow the ball down.
+- Blocks above a hole stay floating. That is expected: only blocks near the
+  hit break loose. Hit them again.
+- Build answers nothing: the cannon and the castle must have the same owner.
+- Particles appear only for a moment, then are cleared on purpose. Without
+  that, anyone arriving later would see an old burst play again.

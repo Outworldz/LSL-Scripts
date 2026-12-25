@@ -1,0 +1,8 @@
+<Project name="XyText" guid="49055C41-7610-4565-9045-5916037C7581">
+	<Object name="Object" guid="78A7444F-4CD0-48AA-85A9-6D8F77708766" active="true">
+		<Script name="XyText Changer.lsl" guid="8E3B0717-A32C-4E84-948A-8A0B3286B3F5">
+		</Script>
+		<Script name="XyText Main.lsl" guid="1D23244D-5F90-472D-B73A-F2C196BDD7DA">
+		</Script>
+	</Object>
+</Project>

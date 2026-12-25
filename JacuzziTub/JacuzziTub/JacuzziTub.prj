@@ -1,0 +1,8 @@
+<Project name="JacuzziTub" guid="A815B304-0EC2-44FA-8B3B-8C87E91DCE02">
+	<Object name="Object" guid="BD1540E8-B0E0-430A-84A8-081B1137F9E5" active="true">
+		<Script name="JacuzziTub-v1.0.lsl" guid="3E8C7195-8E74-43A0-8571-3F71EAF991A9">
+		</Script>
+		<Notecard name="LICENSE.txt" guid="733891A0-EC95-4289-9413-FB9EAB699243">
+		</Notecard>
+	</Object>
+</Project>

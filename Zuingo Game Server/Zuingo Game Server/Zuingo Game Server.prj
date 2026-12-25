@@ -1,0 +1,16 @@
+<Project name="Zuingo Game Server" guid="B4DB4E9A-680B-482D-942F-C2254994A7BE">
+	<Object name="Object" guid="EA630FFC-C034-4C1F-857C-9DF101B63844" active="true">
+		<Script name="AvatarScannerEngine-v1.0.lsl" guid="B439C9E4-9E06-4EF3-A4F6-C8E094A030D7">
+		</Script>
+		<Script name="EventLoggerServer-v1.0.lsl" guid="6CB28B2C-6CDA-411B-9F20-33914AC80407">
+		</Script>
+		<Notecard name="GameServer-v1.0-Config.txt" guid="19AE0567-BE4D-4226-A6CC-B0D75E463712">
+		</Notecard>
+		<Script name="GameServer-v1.0.lsl" guid="A2AC9310-541F-4B7D-9DE0-A33CEDB0D3F4">
+		</Script>
+		<Script name="HourlyJackPotServer.lsl" guid="FDC9A974-9137-4A50-8F0D-7C819706D548">
+		</Script>
+		<Script name="UserDatabaseServer-v1.0.lsl" guid="F04C9B52-9157-491E-9030-B339987BB1EC">
+		</Script>
+	</Object>
+</Project>

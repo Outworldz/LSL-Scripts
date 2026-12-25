@@ -1,0 +1,26 @@
+// :SHOW:1
+// :CATEGORY:Pose Balls
+// :NAME:TGLM
+// :AUTHOR:Learjeff Innis
+// :KEYWORDS:MLP MLPV2 pose balls menu
+// :CREATED:2023-05-13 20:30:41
+// :EDITED:2026-12-22  20:03:54
+// :ID:1179
+// :NUM:2109
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// MLPV2 2.3 multi-pose system by Learjeff Innis, based on MLP by Miffy Fluffy: menus, pose balls, positions, sequences and props.
+// 15-color balls by Lizz Silverstar.
+// Credits: Miffy Fluffy, Lizz Silverstar, Zonax Delorean
+// License: BSD
+// :CODE:
+{Sleep Back} <-0.445,1.354,0.629> <-4.8,0.2,176.6> 
+{Sleep Front} <-0.282,1.373,0.632> <0.0,0.0,178.0> 
+{Breakfast} <-0.786,2.144,0.675> <-4.2,-7.0,-92.0> 
+{Read} <-0.820,1.179,0.537> <0.0,0.0,178.0> 
+{Meditate} <-0.783,2.230,0.561> <-14.1,-7.7,-62.0> 
+{Memories} <0.697,1.242,0.723> <-2.4,16.1,177.9> <-0.076,1.240,0.706> <-1.8,5.7,178.0> 
+{Cuddle 03} <-0.783,2.230,0.467> <-14.1,-7.7,-62.0> <0.783,2.357,0.439> <-17.9,6.4,-109.0>
+{Cuddle 04} <-0.783,2.230,0.467> <-14.1,-7.7,-62.0> <0.783,2.357,0.439> <-17.9,6.4,-109.0>
+{Cuddle 05} <-0.783,2.230,0.467> <-14.1,-7.7,-62.0> <0.783,2.357,0.439> <-17.9,6.4,-109.0>

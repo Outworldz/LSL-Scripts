@@ -1,0 +1,6 @@
+<Project name="Basic Ray Gun" guid="2E50E4BF-E546-4067-B1B0-78BD521527C8">
+	<Object name="Object" guid="EDE5127C-59E4-4942-8CEA-927E5F44280D" active="true">
+		<Script name="basic cast ray gun 0.1.lsl" guid="3B94D612-36EF-48D1-A362-B2E779A7AF12">
+		</Script>
+	</Object>
+</Project>

@@ -1,0 +1,8 @@
+<Project name="Lucky Chair" guid="9D9691BC-8883-4495-9AF6-74B264404B2D">
+	<Object name="Object" guid="E2D22D02-DAB5-4E01-A7D5-58FF1B05D828" active="true">
+		<Notecard name="LICENSE.txt" guid="21FA3546-7A1D-4C11-A899-0A453D6C6282">
+		</Notecard>
+		<Script name="Lucky Chair Engine.lsl" guid="6AF7741C-8C32-4E12-87A6-A22174993695">
+		</Script>
+	</Object>
+</Project>

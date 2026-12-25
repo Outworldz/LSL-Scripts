@@ -1,0 +1,8 @@
+<Project name="Street Lights" guid="2E2359B8-143F-45A8-ABF5-F0C3E83BD811">
+	<Object name="Object" guid="4DF93895-44A5-498B-9921-DD47F960FCBA" active="true">
+		<Script name="Street Light Command Receiver.lsl" guid="ECC83A84-0BEC-487C-B376-48B69787B902">
+		</Script>
+		<Script name="Street Light Server v1.0.lsl" guid="CFCC424B-3FF8-4907-8186-10B0546A9130">
+		</Script>
+	</Object>
+</Project>

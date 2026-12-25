@@ -1,0 +1,8 @@
+<Project name="SwingingDoor" guid="CF31CE89-150F-4FA6-A13D-3A0DABF5B146">
+	<Object name="Object" guid="308CEA18-E14F-414F-B0A7-5F2F25EC478F" active="true">
+		<Notecard name="LICENSE.txt" guid="5426DB7D-5D92-4533-8CB5-8707A94DA791">
+		</Notecard>
+		<Script name="SwingingDoor-v1.1.lsl" guid="DC48317D-F11F-4889-9949-2E8669BAFA22">
+		</Script>
+	</Object>
+</Project>

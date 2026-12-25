@@ -1,0 +1,22 @@
+<Project name="Zuingo" guid="A1ECFD81-8687-459F-A589-9449453B7DF0">
+	<Object name="Object" guid="27A09E93-5743-4444-8459-01E659AB3DE6" active="true">
+		<Script name="Game Engine-v1.0.lsl" guid="4044D104-974A-423F-95A5-64E8B5DDE0A7">
+		</Script>
+		<Script name="GameServerRelay-v1.0.lsl" guid="70808236-4CD3-475E-99E4-CB6CD52CBFC7">
+		</Script>
+		<Notecard name="New Game Setup.txt" guid="94623200-1445-40FD-B688-82E62A2883D4">
+		</Notecard>
+		<Script name="PatternSelector-v1.0.lsl" guid="0B6A3755-EEFD-4386-9C1C-047ED8425ED9">
+		</Script>
+		<Script name="field.lsl" guid="A0532C90-AA0F-4424-AB99-E92B3B0BC5C2">
+		</Script>
+		<Script name="gamevalue.lsl" guid="12260C17-3092-42F0-9313-B24E83242B69">
+		</Script>
+		<Script name="randombar.lsl" guid="735C74DF-DA27-42BD-8BA0-7DB06710395E">
+		</Script>
+		<Script name="rounds-points.lsl" guid="FC987581-3C04-468A-91E4-1E032A29D9D5">
+		</Script>
+		<Script name="LOTI Engine.lsl" guid="51F1123A-C069-41EB-ADDD-11C2538100E8">
+		</Script>
+	</Object>
+</Project>

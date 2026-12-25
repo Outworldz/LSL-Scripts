@@ -1,0 +1,6 @@
+<Project name="Project" guid="500c437e-d1e5-42a8-ba85-ac59b3a1105f">
+	<Object name="Object" guid="be8891ba-2170-49a1-a986-435c79de9e06" active="true">
+		<Script name="Script.lsl" guid="ae975ec2-309e-4dc1-ae86-3eb31c6d794d">
+		</Script>
+	</Object>
+</Project>

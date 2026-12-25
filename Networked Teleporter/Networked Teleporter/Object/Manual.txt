@@ -1,0 +1,43 @@
+// :SHOW:1
+// :CATEGORY:Teleport
+// :NAME:Networked Teleporter
+// :AUTHOR:Nargus Asturias
+// :KEYWORDS:telepad network dialog
+// :CREATED:2023-05-13 20:30:41
+// :EDITED:2026-12-22  20:03:53
+// :ID:1164
+// :NUM:2072
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// Networked telepads: rez a pad wherever you want a teleport point in the region and they find each other.
+// Uses Nargus Asturias' Simple Dialog Module. See Manual.
+// :CODE:
+Telepad Instructions
+
+This Networked Telepad system allows you to
+create teleport points throughout a region.
+Its almost too easy to use.
+ 
+1)  Simply Rez a pad where you want a TP Point.
+2)  Edit the description (*not* the name) of
+     the object to the name of the place
+     (House, Pool, Skybox, etc...)
+3)  Click on the telepad, and choose "Reset" 
+     from the dialog box. Only the owner can do this.
+     (this adds the telepad to the network)
+      
+**Important** if you move a telepad, or delete one,
+ you must use "Reset" to be sure all telepads receive
+ the changes. (Reset just the one you moved, not all of them)
+ 
+ To use it, touch it, choose the destination, then right
+ click it and choose Teleport.
+ 
+ ** advanced configuration options **
+ If the description starts with a minus  (for example -Beach)
+ then the telepad will serve as a direct telepad to that  location.
+ 
+ To change the channel number for the network. Changet the number proceeding the colon in the 
+ teleport pads description.
+ For example    Beach:-99999

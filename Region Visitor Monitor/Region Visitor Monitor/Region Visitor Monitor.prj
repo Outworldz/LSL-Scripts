@@ -1,0 +1,6 @@
+<Project name="Region Visitor Monitor" guid="86E8FAAD-5D75-442A-BBEC-27AB0795D175">
+	<Object name="Object" guid="E885BCF8-8DC5-4E3A-9CD9-76F66FCC1053" active="true">
+		<Script name="Monitor region visitors arrivals and departures.lsl" guid="C57E0AF7-8871-4DAA-B850-A0B3548B3AD7">
+		</Script>
+	</Object>
+</Project>

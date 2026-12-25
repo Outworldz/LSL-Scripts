@@ -1,0 +1,8 @@
+<Project name="Dance Engine" guid="EEA6C6AE-FBD3-47E5-87F4-285FFB3E8196">
+	<Object name="Object" guid="57D6FC12-E882-49FB-A9C9-8D40A42243C0" active="true">
+		<Script name="Dance Engine v1.0.lsl" guid="50DFDF07-2F3E-4619-A633-72A895B7D60B">
+		</Script>
+		<Script name="Relay 1.lsl" guid="623D005A-225A-4C05-B76A-9C05D65B6901">
+		</Script>
+	</Object>
+</Project>

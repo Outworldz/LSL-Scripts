@@ -1,0 +1,6 @@
+<Project name="HotTub" guid="CDB0F0BC-B16A-4251-931A-027E3BD22E00">
+	<Object name="Object" guid="D657E140-68D5-4E86-94DF-8ECEB09D3C37" active="true">
+		<Script name="HotTubEngine-v1.0.lsl" guid="7BEC1E76-D754-4590-BBC1-D2F44037A70D">
+		</Script>
+	</Object>
+</Project>

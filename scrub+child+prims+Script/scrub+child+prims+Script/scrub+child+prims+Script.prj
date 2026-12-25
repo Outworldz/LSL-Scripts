@@ -1,0 +1,6 @@
+<Project name="scrub+child+prims+Script" guid="344F08D0-D24A-44B5-A1C0-D45BECBB1A8F">
+	<Object name="Object" guid="3A77B365-BB5F-470B-9F87-22ED42347424" active="true">
+		<Script name="scrub+child+prims+Script.lsl" guid="B747ABEE-2E09-4583-9406-7C6A54BF4CFB">
+		</Script>
+	</Object>
+</Project>

@@ -1,0 +1,6 @@
+<Project name="Purple Bouncy Particles script" guid="014C886A-3DF4-414B-A764-F992B960C87F">
+	<Object name="Object" guid="B03C5F0A-C0BE-4002-A54B-7981C5F264A9" active="true">
+		<Script name="Purple Bouncy Particles script.lsl" guid="BB3B29AE-DBE6-4BF3-A0A5-C8C1942F9D69">
+		</Script>
+	</Object>
+</Project>

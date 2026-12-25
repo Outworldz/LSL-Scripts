@@ -1,0 +1,6 @@
+<Project name="128-128 teleporter" guid="a5c60588-f776-4c24-9cb4-e66dc72251a3">
+	<Object name="Object" guid="9371298b-a9c7-4963-9308-f5e625b3c338" active="true">
+		<Script name="Script.lsl" guid="2973841f-83a2-4b5e-8b60-1b03217f5888">
+		</Script>
+	</Object>
+</Project>

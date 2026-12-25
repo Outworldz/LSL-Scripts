@@ -1,0 +1,18 @@
+<Project name="TGAO" guid="D5890075-CE3A-4940-9C5B-9EF19A62C7D8">
+	<Object name="Object" guid="3659FC97-416F-4057-BC14-73D41C69F4F5" active="true">
+		<Script name="AlphaMessageCatcher.lsl" guid="C85D5DB9-489C-4C01-B26D-65CA2013D057">
+		</Script>
+		<Script name="AlphaMessageSender.lsl" guid="AEA4EF02-E491-4539-A307-5B323897CFC4">
+		</Script>
+		<Script name="AttachScript.lsl" guid="2F3A3E93-E1D9-4FFE-BC3B-22AECD72BACA">
+		</Script>
+		<Script name="ColorChanger.lsl" guid="1A7752EC-E5F9-494F-8077-6E7A8EA406EF">
+		</Script>
+		<Script name="ConfigLoader.lsl" guid="BDCA7465-BA9A-4AE5-8963-32FAA2DAF21A">
+		</Script>
+		<Script name="Core.lsl" guid="3C674B6A-34AF-44BA-9EDB-737AD37AEF40">
+		</Script>
+		<Script name="Interface.lsl" guid="BE5E3A0C-C5DB-483C-9616-FF149AD40E2C">
+		</Script>
+	</Object>
+</Project>

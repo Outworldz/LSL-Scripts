@@ -1,0 +1,6 @@
+<Project name="llTargetOmega-RotateObject" guid="FE30B138-E639-494B-868C-AB14EFFC727D">
+	<Object name="Object" guid="F70C5C6B-1164-4E43-98B7-DCBF46796D1C" active="true">
+		<Script name="llTargetOmega-RotateObject.lsl" guid="BD10A539-191C-45F3-A0BF-768A2E006C78">
+		</Script>
+	</Object>
+</Project>

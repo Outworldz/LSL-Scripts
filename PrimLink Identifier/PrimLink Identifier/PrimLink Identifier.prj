@@ -1,0 +1,6 @@
+<Project name="PrimLink Identifier" guid="45E6E243-9F11-4169-9AC0-FBE91B28C528">
+	<Object name="Object" guid="D1230E52-9C37-4428-82B7-C02D8422402C" active="true">
+		<Script name="PrimLink Identifier.lsl" guid="9EEF2910-DA45-4574-93F2-CD6F998B4FF2">
+		</Script>
+	</Object>
+</Project>

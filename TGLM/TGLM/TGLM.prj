@@ -1,0 +1,44 @@
+<Project name="TGLM" guid="D5F2DD2C-98A7-4288-A320-43FA9525C2BD">
+	<Object name="Object" guid="3D96EE42-3826-4902-849A-997137A0D30A" active="true">
+		<Notecard name="MENUITEMS.Test.txt" guid="2CF78A21-2AFD-4206-9791-C2739EFE929B">
+		</Notecard>
+		<Notecard name="MENUITEMS.txt" guid="2E98F7E1-FC2C-450C-8A22-DA0EFF5B25D7">
+		</Notecard>
+		<Notecard name="POSITIONS.txt" guid="5BE3F142-4C41-4C9A-AECC-D180B8A230D7">
+		</Notecard>
+		<Script name="memory.lsl" guid="44183775-50FE-4D9E-B0EF-9AB1582CC37B">
+		</Script>
+		<Script name="~MLPT-AutoZhao.lsl" guid="84640560-8FD7-4045-B508-3C79A49B4B05">
+		</Script>
+		<Script name="~memory.lsl" guid="39B05E9D-AAF5-4783-BA23-6C05B5D4F884">
+		</Script>
+		<Script name="~menu.lsl" guid="1340AD44-74EE-4D11-B9C7-E5E226B966CF">
+		</Script>
+		<Script name="~menucfg.lsl" guid="D49CD7EA-24EA-4F9C-BAA3-CE24D59EFFE4">
+		</Script>
+		<Script name="~pos.lsl" guid="51C6924C-038F-40DB-A01C-7F24116C3550">
+		</Script>
+		<Script name="~pose.lsl" guid="E72F8B2B-7092-498F-8027-9F6955078F61">
+		</Script>
+		<Script name="~poser 1.lsl" guid="EC408879-F3A7-4834-A429-3AA13A36EA2B">
+		</Script>
+		<Script name="~poser 2.lsl" guid="01465BDD-C47F-43BD-B938-D1FD2CB9AA59">
+		</Script>
+		<Script name="~poser 3.lsl" guid="F342CF71-62E0-4885-8420-81F225A506CA">
+		</Script>
+		<Script name="~poser 4.lsl" guid="5E9BA741-CCFF-4346-814A-20DB52BD5EBE">
+		</Script>
+		<Script name="~poser 5.lsl" guid="A4CC74AE-56BC-443B-9C7A-690957CE1562">
+		</Script>
+		<Script name="~poser.lsl" guid="1372EFE3-5480-470C-978E-052C7AFBC0F4">
+		</Script>
+		<Script name="~props.lsl" guid="98EE524D-C573-461F-B52C-E7C4C32535A9">
+		</Script>
+		<Script name="~run.lsl" guid="2226DDE8-E3FF-46A8-88CF-F294C79FE257">
+		</Script>
+		<Script name="~sequencer.lsl" guid="2FE886FE-01AB-41E6-954B-86915158B771">
+		</Script>
+		<Script name="~timeout.lsl" guid="C7A88891-411B-4323-AB3D-BB97A2A4E7D4">
+		</Script>
+	</Object>
+</Project>

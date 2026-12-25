@@ -1,0 +1,43 @@
+// :SHOW:1
+// :CATEGORY:Dialog
+// :NAME:PrimDrive Menu Engine
+// :AUTHOR:FENIRSTARDUST
+// :KEYWORDS:menu dialog notecard linkset data primdrive
+// :CREATED:2024-11-20 00:59:17
+// :EDITED:2026-12-22  20:03:53
+// :ID:1168
+// :NUM:2085
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// Notecard-driven multi-page dialog menus. !NC_2_PrimDrive loads menu notecards into linkset data (the prim drive);
+// the menu engine shows pages and submenus from it. Each menu notecard: first line = description, then button,type,action,payload lines.
+// :CODE:
+my desc for sub menu one
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+back,t,main,1,this is never read with tomenu
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,

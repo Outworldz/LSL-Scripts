@@ -1,0 +1,6 @@
+<Project name="Parachute for OpenSim" guid="859434A7-7D8E-4AF5-94CF-1BF69C5672B0">
+	<Object name="Object" guid="94A01CE5-B5BE-4CA6-8513-968DB4F7F551" active="true">
+		<Script name="Parachute v.1 Ricardo Sorciere Opensim.lsl" guid="D0AD74F1-42D4-4FEC-B6BE-B172B06F0557">
+		</Script>
+	</Object>
+</Project>

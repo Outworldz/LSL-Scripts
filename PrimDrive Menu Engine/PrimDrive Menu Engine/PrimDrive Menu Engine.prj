@@ -1,0 +1,14 @@
+<Project name="PrimDrive Menu Engine" guid="0E38769C-91DB-4D41-8FC8-A771D1F54A79">
+	<Object name="Object" guid="71AB5677-EDE0-443F-9B11-F2F2CA76D371" active="true">
+		<Script name="!NC_2_PrimDrive_9002.1.lsl" guid="141A131F-DBC1-4FF2-8310-ACC6B7D53535">
+		</Script>
+		<Notecard name="!NC_2_primdrive.txt" guid="C06FC329-AFC3-4751-9117-1AC365DE4F81">
+		</Notecard>
+		<Notecard name="main.txt" guid="34BD7FE1-5BFB-473C-8D2A-21E104F8F9CE">
+		</Notecard>
+		<Script name="menu_engine v9000.1.lsl" guid="1EA99871-DA55-4CCD-ABB4-0643C62F2297">
+		</Script>
+		<Notecard name="submenu1.txt" guid="EFC0EC72-75BB-4D2D-A97C-17F27E5EAACD">
+		</Notecard>
+	</Object>
+</Project>

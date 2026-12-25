@@ -1,0 +1,10 @@
+<Project name="Networked Teleporter" guid="DF65D7BF-B23B-4D5E-85AC-E75C2BC95518">
+	<Object name="Object" guid="C5C198F7-80DB-4633-9C48-23FC24473E04" active="true">
+		<Script name="DialogControl.lsl" guid="1748EAA6-1874-4051-84BB-5B07D94B1E5E">
+		</Script>
+		<Notecard name="Manual.txt" guid="07B3BCE3-0968-4B6F-8143-9BA81BB10FBD">
+		</Notecard>
+		<Script name="Teleport Manager.lsl" guid="570BB2C6-C726-42EB-BDB3-B3ABA86D433E">
+		</Script>
+	</Object>
+</Project>

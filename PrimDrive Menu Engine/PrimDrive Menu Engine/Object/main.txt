@@ -1,0 +1,22 @@
+// :SHOW:1
+// :CATEGORY:Dialog
+// :NAME:PrimDrive Menu Engine
+// :AUTHOR:FENIRSTARDUST
+// :KEYWORDS:menu dialog notecard linkset data primdrive
+// :CREATED:2024-11-20 00:59:15
+// :EDITED:2026-12-22  20:03:53
+// :ID:1168
+// :NUM:2083
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// Notecard-driven multi-page dialog menus. !NC_2_PrimDrive loads menu notecards into linkset data (the prim drive);
+// the menu engine shows pages and submenus from it. Each menu notecard: first line = description, then button,type,action,payload lines.
+// :CODE:
+This is my description
+common-name,action type,action,payload,,,,
+SUB-Menu1,t,submenu1,2
+test e,e,farts,42,,,,
+testnupe
+common-name,action type,action,payload,,,,
+common-name,action type,action,payload,,,,

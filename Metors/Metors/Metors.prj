@@ -1,0 +1,10 @@
+<Project name="Metors" guid="F5D51C02-BF24-45BF-A796-12413DE750C2">
+	<Object name="Object" guid="2340ECCA-FC11-46FF-B23A-D8EB7914C929" active="true">
+		<Script name="DayChecker1_00.lsl" guid="FAA660B6-C98F-4370-BE24-9FFE7070C673">
+		</Script>
+		<Script name="Meteors.lsl" guid="43A9CF90-CD94-486B-B21A-AAC31A377CC6">
+		</Script>
+		<Notecard name="readme.txt" guid="8FCC80F8-44B9-46D5-8DC3-7F10A9586621">
+		</Notecard>
+	</Object>
+</Project>

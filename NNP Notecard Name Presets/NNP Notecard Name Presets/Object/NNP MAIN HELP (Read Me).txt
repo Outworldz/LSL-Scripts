@@ -1,0 +1,493 @@
+// :SHOW:1
+// :CATEGORY:Notecard Reader
+// :NAME:NNP Notecard Name Presets
+// :AUTHOR:Laura Ess
+// :KEYWORDS:presets notecard name threat level
+// :CREATED:2026-12-21 19:10:37
+// :EDITED:2026-12-22  20:03:53
+// :ID:1165
+// :NUM:2076
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// Stores large numbers of script presets in the NAMES of notecards instead of their contents.
+// llGetInventoryName needs no OSSL threat level, so it works in any region. Includes a template script and full help notecard.
+// Credits: Variable Name, Variable Type
+// License: CC BY-SA 4.0
+// :CODE:
+// NNP MAIN HELP (READ ME)
+// written in Jan 2025 by Laura Ess
+
+OVERVIEW
+This is a method for reading/loading LARGE number of 
+"presets" (default values of variables) that make the main 
+script work properly. If you have a only a few such variables, say five or less, 
+then it may be easier to just edit the script to change their 
+values, or to read and save CSV lists to an object's 
+Description parameter, or use a simple Notecard write and 
+read to read successive lines in a notecard. 
+
+However there issues with each of these techniques. The 
+Description field is limited to 127 characters (including 
+delimiters like ","), and the integrity of that field is not 
+guaranteed. The reading from and writing to Notecards in 
+OpenSim ONLY works in regions that allow a HIGH THREAT level 
+for scripts.
+
+This technique uses the NAME of a notecard (called a PRESET 
+LINE because only one line is used), instead of its CONTENTS 
+to save data. Each line has a TAG to identify which 
+variable(s) it stores, and one or more data entries to save 
+to those variables.
+
+Using LLGETINVENTORYNAME to read the name has NO THREAT LEVEL 
+so can be done in any region. Each notecard name can only be 
+63 characters long, but you can have as many notecards in an 
+object's inventory as you need. The NOTECARD NAME method can 
+store either single or multiple presets in one preset line. 
+Each preset notecard can be stored and organised in out-world 
+text files, and your inventory in-world (see ORGANISING 
+PRESETS). To use the presets, you just drag a copy of 
+it into the script object's inventory.
+
+
+
+PRESET LINE FORMATS
+The basic format for each notecard preset line is...
+
+    [TAG]DATA
+    
+...where TAG is text identifying which code parses the data 
+from that line, and DATA is the text of the data to be 
+parsed. The following are three working examples of this. Any 
+time a working example of a preset line is shown, 
+a number in (brackets) to the left of the example shows the 
+number of characters used in the line (maximum of 63): 
+
+(11)   [DEBUG]TRUE
+        TAG   DATA
+
+The text between brackets is set to UPPER CASE, trimmed of 
+blanks beginning and end, and assigned to the PresetTAG 
+variable. So, "[DEBUG]", "[dEBUG]", "[   debug]", and 
+"[ deBug ]" are all assigned to PresetTAG  as "DEBUG". 
+
+Likewise the DATA text is is trimmed at the beginning but 
+otherwise unedited, and passed to one or more variables 
+called  data0, data1, data2, data3, data4, data5, data6, or 
+data7. The only restriction on the data text is that you 
+can't use ";" as this is a delimiter between presets, see 
+below) or ":" because this is a delimiter for sorting. Having 
+"::" anywhere on a preset line forces it into being a COMMENT 
+LINE and it will be ignored in loading. Also you don't need 
+to use "<" and ">" for vector and rotation presets, because 
+the (vector) and (rotation) casts are used to decipher the 
+presets. Quotes are optional in data for lists, but probably 
+needed if some of the data has a comma in it. 
+
+Also, as there's a maximum number of 63 characters in a 
+notecard name of 63 characters. The TAG delimiters take up 
+two characters so you have  at most 61 characters for both 
+TAG and data. If you run out of characters, split the lines 
+in two (see the NAMES example below).
+
+
+In the following examples...
+
+(11)   [DEBUG]TRUE
+
+...this is parsed by the DEBUG code with a value of TRUE.
+
+(48)   [NAMES]01:"Captain KirK", "Dr McCoy", "Mr Spock"
+(48)   [NAMES]02:"Nurse Chapel, "Mr Scottie", "Mr Kyle"
+
+...the 01 and 02 before the ":" are used for sorting and 
+ignored, but the two lines of data after the ":" are parsed 
+by the NAMES code, which adds these to a single list as 
+["Captain KirK", "Dr McCoy", "Mr Spock","Nurse Chapel", "Mr 
+Scottie", "Mr Kyle"]. 
+
+(12)   [SIZE]2.37;10.3;3.0
+
+... this parses three float numbers to the SIZE code, which 
+assigns them to variables: Width, Length and Height. 
+
+The Parsing coding for the above is shown in the  PARSING 
+PRESETS section.
+
+
+
+COMMENT LINES & SORTING
+A comment line is any preset line that fails to have the 
+correct format, or which has "::" in it. For example, all of 
+these are comment lines... 
+
+(A)    DEBUG]TRUE
+(B)    [NAMES !- - - - Star Trek Names 
+(C)    [NAMES]:: - - - Star Trek Names 
+(D)    [NAMES]01::"Captain KirK", "Dr McCoy", "Mr Spock"
+(E)    [SZE]2.37;10.3;3.0
+(F)    []02:"Nurse Chapel, "Mr Scottie", "Mr Kyle"
+  
+So, (A) has no opening bracket for the TAG; (B) has no 
+closing bracket; (C) has a :: in the line; (E) has a typo for 
+the TAG (supposed to be SIZE) and wont get parsed at all; and 
+(F) hgas brackets but no TAG text so that wont be parsed 
+either.   
+
+Several preset lines with the SAME TAG (for a list or string) can 
+use a sorting value after the closing TAG bracket and a ":". 
+We can see an example of this with the NAMES examples. 
+Typically you'd use a sorting alue when the order of the list when
+that order matters. The example below shows a list of rail 
+track names (they all start with "=") for a scripted engine....
+
+(47)    [ROUTES]00:  =MainlineUp,=MainlineDown,=BigCity
+(43)    [ROUTES]02a: =JensonCity,=JensonYard,=Depot
+(44)    [ROUTES]02~: =BoonDocks,=Airport,=BluSkyCity
+(29)    [ROUTES]99:  =Track,=Alt,=EOT
+
+ ...All the text before the ":" is ignored, but they affect 
+the order the lines are sorted. The data entries are trimmed 
+at the beginning but are otherwise unaffected. In the host 
+script, the engine checks the name of the tracks before it 
+until it finds a match. The =Track, =Alt and =EOT (end of 
+track) entries are defaults so are always the last entries of 
+the Routes List. Another wexample of sorting is to a string:
+
+(20)    [INFO]01:INFORMATION
+(29)    [INFO]0:This is an example of
+(32)    [INFO]0a:how sorting works when 
+(37)    [INFO]0b:adding  to a string or list.
+
+...this all adds to a multiple line information string (see 
+the PARSING section). 
+
+You can also put spaces or characters in the beginning of a 
+preset line (the "|" below shows the start of the line). e.g...
+    
+(13)    |~[DEBUG]FALSE
+(14)    |[TWO]data,data
+(15)    |![ONE]data,data
+(18)    |. [SEVEN]data,data
+(19)    |?  [DEBUG]TRUE
+(20)    |[FOUR]data,data;more
+(20)    |[SIX]data
+(30)    |look at this   [FIVE]data,data
+
+...because the lines are sorted in alpha order, the ones 
+starting with characters which have a lower ASCII code than  
+"[" (ASCII 91) will sort to above those. The line 
+starting with "look at this" sorts to after those starting 
+with "[" because "l" is ASCII 108. Finally the line with ~ 
+is last because it's ASCII code is 126. Normally this 
+probably won't make any difference but it does mean you can 
+force a preset line into a particular position in the 
+inventory.  You can see above the TAG DEBUG appears at the 
+start and end with two different values. Perhaps the variable 
+this is assign two decides whether or not to show the preset 
+lines as they load, but turns that off after it's done.
+
+
+
+MANAGING PRESETS 
+Notecard Name Presets need to be managed, or you might lose 
+track of which variable is set to which value. One way of 
+doing is is creating a text file and enter one preset line on A
+each line, complete with sample data that shows either theBA
+NAME of the variable or the TYPE of variable, or perhaps BCA
+ALTERNATIVE text options. e.g....BACBDCDE
+
+(A)   ![SHOWLOAD]Show
+(B)   ![SHOWLOAD]integer
+     
+(D)   [CRASHOPTION]burn/delete/TPHome
+
+(E)   [SECURITY]access,AVnames,GroupName
+(F)   [SECURITY]str,str,str    
+    
+In the above examples, line (A) and (E) lists the NAME of the variable, 
+whereas (B) and (F) shows the TYPE of variable.
+
+A finished blank preset list might look like this (borrowed from a 
+Turnout script):
+
+        ![CONTROL]AVnames;GroupName;Security 
+        ![ECHOTAGS]EchoFlag
+        [FLOATLINES]str
+        [ID]TurnID;TurnName
+        [PATHS]pathcode;name
+        [RELAY]RelayMode
+        [TYPE]switch/button/light
+
+...In all but two lines show the NAMES of the variables 
+parsed to. TYPE shows three text alternatives and FLOATLINES 
+just shows what type of variabe is used. None of these are the 
+final form of the Presets. After you've done this, copy all 
+lines to another part of the text file, and then replace the 
+name/type/alts with the value you want to use. e.g....
+
+(53)    ![CONTROL]Master Builder,Laura Ess;S-T-E-G Crew;AVNAMES
+(20)    ![ECHOTAGS]menu,path
+(21)    [FLOATLINES]name,path
+(20)    [ID]23;Jenson's Fork
+(20)    [PATHS]l;Jenson City
+(17)    [PATHS]c;Mainline
+(19)    [PATHS]r;Sorting Yd
+(12)    [RELAY]SHOUT
+(12)    [TYPE]switch
+
+...In this example  we're setting Master Builder and Laura 
+Ess to have access to this script. The Turnout ID is #23 and is 
+called "Jenson's Fork". The PATHS presets are different 
+entries to a Path list and a Name list, after they're parsed 
+the Path list looks like ["l","c","r"]  and the names list 
+looks like ["Jenson City","Mainline","Sorting Yd"]. THe 
+CONTROL presets list "Master Builder,Laura Ess" as the the 
+avatars that can access it, it's owned by the "S-T-E-G" 
+group, and access to to the AVs.The ECHOTAGS and FLOATLINE 
+variables determine what is echoed to chat or appears in 
+floating text, and RELY indicates that that the Switch script 
+communicates using LLSHOUT.
+
+Suppose we want to economise the last two presets? Instead of 
+two lines they could be added to just one In that case it 
+might look like this..
+    [CONFIG]RelayMode;switch/button/light
+
+and and example is...
+
+    [CONFIG]SHOUT;switch
+
+
+
+ORGANISING PRESETS
+Login and open your inventory. Create blank notecards for 
+each  blank preset line in the text file. Then select and 
+copy the text of each blank, to the name of a blank notecard. 
+As you do this, the presets will rearrange themselves into 
+alpha order. Once you have all your blank presets names, you 
+should put them in a folder, and name that appropriately 
+(maybe TURNOUT PRESET BLANKS). e.g....
+
+    TURNOUTS
+      BLANK
+
+If you want to create a set of particular presets like the 
+ones above, copy the folder and contents and rename it 
+appropriately (e.g. Jenson's Fork). Then it's a matter of 
+copying the text for each preset from the lines with values 
+in them, and then pasting that text when you rename the 
+equivalent preset. If you have more than one preset for for a 
+line (e.g. the PATHS entries above) the copy the blank entry 
+for each extra, and copy over the values to each one.
+
+At the end of this process you should have two copies of each, 
+one out-world (in a text file) and one in-world (in folders). 
+
+TURNOUTS
+  BLANK
+  Jenson's Fork
+     ![CONTROL]Master Builder,Laura Ess;S-T-E-G Crew;AVNAMES        
+     ![ECHOTAGS]menu,path        
+     [FLOATLINES]name,path        
+     [ID]23;Jenson's Fork        
+     [PATHS]c;Mainline        
+     [PATHS]l;Jenson City        
+     [PATHS]r;Sorting Yd        
+     [CONFIG]RelayMode;switch/button/light
+
+            
+Once you've done that you can copy the notecard presets into 
+the inventory of the object. You now have collections of 
+Preset Lines in your Inventory, in the scripted object, and a 
+backup in a text file as well. 
+
+
+
+DUPLICATE PRESET LINES
+
+It's easy to accidentally copy DUPLICATE preset line notecards into 
+an inventory and not realise that you've done that. A momentary 
+distraction and a lapse in focus is all it takes.
+
+If you have  duplicated presets in an objects inventory, one 
+of two things will happen. 
+
+* For SINGLE presets the last copy of the preset will be set 
+  for the related variables. This might not make any difference
+  but if you have two copies of a Preset that are different the
+  last version is used. 
+  
+* MULTIPLE presets might accumulate extra values/entries if 
+  say, they're ADDED (see below) to a list or string.  
+
+When in doubt, delete ALL presets in that inventory and copy 
+the vesions in your inventory them across to the object's 
+inventory again. 
+
+
+
+LOADING & PARSING  PRESETS
+
+Once you've created you presets, you need code to load and 
+parse the presets to variables. This requires a certain 
+amount of copying code from the Presets Template.lsl file and 
+modifying that to match the varibles to bbe set of the 
+presets. 
+
+The first step is to define the global variables that the 
+preset will set. Go through the text file with the blank 
+presets and either add those, or move them from existing 
+locations and paste them together. e.g the definition look 
+like ....
+
+    ![CONTROL]AVnames;GroupName;Security 
+    ![ECHOTAGS]EchoFlag
+    [FLOATLINES]str
+    [ID]TurnID;TurnName
+    [PATHS]pathcode;name
+    [CONFIG]RelayMode;switch/button/light
+
+...so the definitions might look something like this, with 
+comments to remind you of possible values:
+
+    string  AVnames;
+    string  GroupName;
+    string  Security;   // PUBLIC/AVNAMES/GROUP
+    integer EchoFlag:   // menu, path, lock 
+    String  FloatLlines;// name, id, path 
+    integer TOio;       // 01-99
+    string  TOname;
+    list    PathList;   // l, c, r, x, or y
+    list    NameList;
+    string  RelayMode;  // shout/say/whisper/region
+    string  TOtype;     // switch/button/light
+
+You then need to copy code for loading and parsing the presets. The choices for this are:
+
+* Copy the code to the BEGINNING of the DEFAULT STATE;
+
+* Make the code the WHOLE of the DEFAULT STATE, and when it finishes
+  loading and parsing, jump to another state (e.g. state READY); or 
+
+* Make the code a USER FUNCTION (e.g loadPresets())and then call it
+  from the DEFAULT STATE. 
+  
+All of these mean that the presets get loaded when the object is rezzed or reset, because the default state is always run. Making it a user-function involves adding "loadPresets(){" at the start of the code, and "}" at the end of thge code. 
+
+In this version, the  DEFAULT state is used only to read the 
+presets and made alterations to those. You need to 
+DEFINE each preset variables with other GLOBAL VARIABLES, 
+before the DEFAULT state. You also need to edit the code in 
+the parsing/reading section of the script so that each TAG 
+will have an ENTRY that assigns the data of that preset. 
+
+
+        if(PresetTAG=="SHOWLOAD") Show = (integer)data0;
+        
+...which means that Show is set to ON for the duration of the 
+loading process, but set to OFF after that's finished. The 
+following code (if placed at the right spot) would show each 
+preset line being read (line breaks inserted for clarity):
+
+if (Show==1) 
+    llSay(0,"("+(string)LoopIndex+") "+
+     llChar(34)+NotecardName+llChar(34)
+    );
+
+...when used with the following parsing code...
+
+    if(PresetTAG=="INFO"){
+        if (ObjectInfo=="") ObjectInfo="\n";
+        ObjectInfo =  ObjectInfo+strData+"\n";
+    }
+
+... will make the string ObjectInfo look like this when llSay'd:
+
+    INFORMATION
+    This is an example of
+    how sorting works when 
+    adding to a string or list.
+
+This is known as ADDING to an existing variable. Strings will 
+add more text, and lists will add more entries to the list. 
+The list equivalent looks like... 
+
+    if(PresetTAG=="LIST") RandomList = RandomList + [data0];
+
+...or...
+
+    if(PresetTAG=="LIST"){ 
+        List1 = List1 + [data0];
+        List2 = List2 + [data1];
+        List3 = List3 + [data2];
+    }
+
+
+POST LOADING  PROCESSING
+You can add code after the parsing scripts (and notecard 
+reading loop) to check and correct or modify the loaded 
+presets. For example, This code (from a railway engine 
+script) checks the SpeedUnit variable and resets it a code 
+that the main script will understand:
+
+        SpeedUnit = llToUpper(SpeedUnit);
+        if  (llSubStringIndex("USA,IMPERIAL,MPH", data0)>-1) 
+            SpeedUnit = "MPH"; // for miles/hour
+        } else if (llSubStringIndex("SI,METRIC,KPH", data0)>-1){
+            SpeedUnit = "KPH"; // for kilometers/hour
+        } else {
+            SpeedUnit = "RAW"; // uses raw float values
+        }
+
+... later in the main script, SpeedUnit will be used create 
+floating text that tells the user how fast the engine is going.
+
+The main thing is that you can correct for errors. Ideally 
+you assign a default. e.g...
+
+    string   Type       = "switch";
+    integer  NumEngines = 1;
+    integer  OutsideMSG = FALSE;
+    
+...however some preset variables might not have a default, 
+like...    
+
+    string TTroute;
+    
+...but need to be added to make the main script work. You can 
+catch this in the POST LOADING scripts. e.g....
+
+    if(TTroute="") llOwnserSay("* TTroute NOT SET!!\n"+
+                            "\tpls add/correct Preset."); 
+                            
+...as a warning to the user. Yoiu might also want to 
+construct variables from a number of presets.  e.g...
+
+    if(RCSN == 0)      RCSN      = (integer)("0x" + llGetSubString((string)llGetKey( ), -6, -1));
+    if(RCChannel==0)   RCChannel = (integer)("-" + (string) RCCode + ( (string)(RCSN) ));
+
+In the above example, RCSN is an integer which you can  
+either set with a preset, or have it generated from the 
+object's UUID. The RCChannel variable is used for messages 
+and created from RCCode variable (a number between 0 and 3) 
+and the RCSN variable. If RCSN were swet to 21340 and the 
+RCCode was 3 (for an engine) this would generate a result of 
+-321340. But if no RCSN and no RCCode was set it will be semi
+random (e.g. -083030, but the same number every time (because the 
+UUID of the object is the same). 
+
+You do all this in the POST LOADING section. 
+
+
+
+SCRIPT LICENSE
+NNP OpenSim Presets System © 2025 by Laura Ess is licensed 
+under CC BY-SA 4.0. To view a copy of this license, visit 
+https://creativecommons.org/licenses/by-sa/4.0/. 
+This license requires that reusers give credit to the creator.
+It allows reusers to distribute, remix, adapt, and build upon 
+the material in any medium or format, even for commercial 
+purposes. If others remix, adapt, or build upon the material, 
+they must license the modified material under identical terms.

@@ -1,0 +1,6 @@
+<Project name="Music+Player+CD+Script" guid="96ACAF9C-01E0-4B1D-B155-BB225427F39C">
+	<Object name="Object" guid="438C1F47-5425-43DE-9FAA-3064230C5870" active="true">
+		<Script name="Music+Player+CD+Script.lsl" guid="A50D308B-6AC9-4A67-B375-EDFA7B2EAC51">
+		</Script>
+	</Object>
+</Project>

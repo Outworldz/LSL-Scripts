@@ -1,0 +1,6 @@
+<Project name="Animesh Animation Script" guid="9587C20E-ACEF-4B9B-89A3-D763D0B7E3F7">
+	<Object name="Object" guid="A88255BD-C18B-4249-8070-F3BA8B1E755F" active="true">
+		<Script name="Animesh Animation Script.lsl" guid="702470B7-D257-417B-9C23-6A2DB34C9115">
+		</Script>
+	</Object>
+</Project>

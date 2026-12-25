@@ -1,0 +1,6 @@
+<Project name="Animesh_Sequencer" guid="6C714D78-439D-4E5B-B15D-54B592015B1F">
+	<Object name="Object" guid="B91376DA-81AD-4A14-8EE2-98112D6F7B3E" active="true">
+		<Script name="Animesh_Sequencer.lsl" guid="6CCA4577-CB13-4651-85FF-7CC75557CE1D">
+		</Script>
+	</Object>
+</Project>

@@ -1,0 +1,37 @@
+// :SHOW:1
+// :CATEGORY:Pose Balls
+// :NAME:TGLM
+// :AUTHOR:Learjeff Innis
+// :KEYWORDS:MLP MLPV2 pose balls menu
+// :CREATED:2023-05-13 20:30:41
+// :EDITED:2026-12-22  20:03:54
+// :ID:1179
+// :NUM:2107
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// MLPV2 2.3 multi-pose system by Learjeff Innis, based on MLP by Miffy Fluffy: menus, pose balls, positions, sequences and props.
+// 15-color balls by Lizz Silverstar.
+// Credits: Miffy Fluffy, Lizz Silverstar, Zonax Delorean
+// License: BSD
+// :CODE:
+// Single Person Animations
+
+MENU Single | ALL | WHITE
+POSE Sleep Back | sleeping-onback
+POSE Sleep Front | sleeping-stomach
+POSE Breakfast | breakfastinbed 
+POSE Read | read-a-book-onstomach
+POSE Meditate | meditate
+SWAP
+STOP
+BACK
+
+MENU Cuddles | ALL | BLUE | PINK
+POSE Memories | makingmemories-m | makingmemories-f
+POSE Cuddle 03 | Cuddle 03M | Cuddle 03F
+POSE Cuddle 04 | Cuddle KM | Cuddle KF
+POSE Cuddle 05 | Cuddle LM | Cuddle LF
+SWAP
+STOP
+BACK

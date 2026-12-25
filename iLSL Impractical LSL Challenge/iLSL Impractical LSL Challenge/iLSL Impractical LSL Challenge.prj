@@ -1,0 +1,6 @@
+<Project name="iLSL Impractical LSL Challenge" guid="9BED84B1-C86C-4A23-8119-E45C0CAA8E6C">
+	<Object name="Object" guid="4BBAFBC9-9B60-4F14-8466-056B11E87AC8" active="true">
+		<Script name="iLSL.lsl" guid="8C8ED153-F9DA-4BD3-8B05-C5738C166582">
+		</Script>
+	</Object>
+</Project>

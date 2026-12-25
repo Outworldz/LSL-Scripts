@@ -1,0 +1,8 @@
+<Project name="Breakable Wall" guid="8E96FC01-1A4A-4880-A075-1DB00C29CC9D">
+	<Object name="Object" guid="5000E71A-06B2-457B-9375-C52B437CF919" active="true">
+		<Script name="BreakableChunk.lsl" guid="E8259DDB-97AC-4E4D-BF51-2DCC0EA1817F">
+		</Script>
+		<Script name="BreakableWallBuilder.lsl" guid="E6F5C7FE-6163-4CAA-AF1B-39FA458C1E24">
+		</Script>
+	</Object>
+</Project>

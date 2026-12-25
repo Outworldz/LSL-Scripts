@@ -1,0 +1,6 @@
+<Project name="WETV" guid="E4828C93-E462-4A06-B131-0719AF2C332F">
+	<Object name="Object" guid="BFA8F93D-42E1-4B18-BAEE-AC072FD811C4" active="true">
+		<Script name="WETV v1.3HT.lsl" guid="BAF01517-F43A-43CD-8E78-FCAE7A2164CC">
+		</Script>
+	</Object>
+</Project>

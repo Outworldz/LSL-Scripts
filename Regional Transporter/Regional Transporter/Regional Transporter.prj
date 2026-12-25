@@ -1,0 +1,6 @@
+<Project name="Regional Transporter" guid="1A6CA259-1285-4E77-8C7C-D07B6FBA236A">
+	<Object name="Object" guid="50A5F6CB-A5FB-45BD-B13C-8E74CFDB4014" active="true">
+		<Script name="Regional Transporter.lsl" guid="ED234C2D-FC3A-46A6-A8F2-4C82147A2B29">
+		</Script>
+	</Object>
+</Project>

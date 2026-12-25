@@ -1,0 +1,14 @@
+<Project name="NNP Notecard Name Presets" guid="4B0B7DF4-F793-4F61-AD54-87F2EA6D87E5">
+	<Object name="Object" guid="6BB46E88-D219-414E-B95C-731BB3CF8124" active="true">
+		<Notecard name="Example Help.txt" guid="675AF6D9-8969-41BC-90EE-9929C97BB688">
+		</Notecard>
+		<Script name="Example Script.lsl" guid="3B1A94B7-07C4-46E7-8B84-EC3CFF683AFA">
+		</Script>
+		<Notecard name="NNP MAIN HELP (Read Me).txt" guid="EC545420-EAC5-4C0A-8123-535ED76FD6B1">
+		</Notecard>
+		<Notecard name="Template Help.txt" guid="4E1C7371-D50B-49DD-8E62-33C88284509A">
+		</Notecard>
+		<Script name="Template Script.lsl" guid="9BB85E17-BC8C-4A54-BDA4-B432F98A43F1">
+		</Script>
+	</Object>
+</Project>

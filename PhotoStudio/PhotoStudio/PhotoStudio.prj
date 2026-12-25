@@ -1,0 +1,6 @@
+<Project name="PhotoStudio" guid="928C6D1B-C896-44C1-A945-E24238D648A3">
+	<Object name="Object" guid="390430F5-0659-496A-842E-0241EA5AD927" active="true">
+		<Script name="PhotoStudioEngine-v1.0.lsl" guid="54B4B290-E612-414D-BFCC-2B68AB651984">
+		</Script>
+	</Object>
+</Project>

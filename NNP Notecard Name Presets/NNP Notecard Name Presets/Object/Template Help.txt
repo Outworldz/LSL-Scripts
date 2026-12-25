@@ -1,0 +1,105 @@
+// :SHOW:1
+// :CATEGORY:Notecard Reader
+// :NAME:NNP Notecard Name Presets
+// :AUTHOR:Laura Ess
+// :KEYWORDS:presets notecard name threat level
+// :CREATED:2026-12-21 19:10:37
+// :EDITED:2026-12-22  20:03:53
+// :ID:1165
+// :NUM:2077
+// :REV:1
+// :WORLD:Second Life, OpenSim
+// :DESCRIPTION:
+// Stores large numbers of script presets in the NAMES of notecards instead of their contents.
+// llGetInventoryName needs no OSSL threat level, so it works in any region. Includes a template script and full help notecard.
+// Credits: Variable Name, Variable Type
+// License: CC BY-SA 4.0
+// :CODE:
+NPP TEMPLATE HELP
+=================
+This text explains the use of NPP TEMPLATE.lsl, which is 
+an example of using the Notecard Name Presets (NNP) 
+system. You will also find an overview of NNP in the NNP 
+HELP text file. Please read that first if you haven't
+already.
+
+This is the TEMPLATE script, to be copied into the main script 
+and edited for your own use. In this example the loading loop 
+and code is in a USER-FUNCTION called loadPresets(). You would 
+call this somewhere in the default State. The loadingFlag
+variable sets whether the scipt echoes the preset lines as
+they load. There's also some examples of post loading corrections. 
+
+After Post Loading happens, touch the and it shows the values 
+(after POST LOADING adjustments) of the presets in the chat. 
+
+The following shows the presets used in this template. 
+
+-- by Variable Name
+
+    [LOADING]loadingFlag 
+    [STRINGS]String1 
+    [STRINGADD]sort:String2add
+    [STRINGADDL]sort:String3line
+    [LISTREPLACE]ListReplace 
+    [ADDLISTONE]sort:List2Add
+    [INTEGERS]Integer1 
+    [FLOATS]Float1
+    [VECTORS]Vector1
+    [ROTATIONS]Rotation1
+
+    [MANYPRESETS]mString;mList;mInteger;mFloat;mVector;mRotation
+
+    [MANYLISTS]sort:ListID;ListName;ListRating
+
+-- by Variable Type
+
+    [LOADING]integer 
+    [STRINGS]string
+    [STRINGADD]sort:string
+    [STRINGADDL]sort:string
+    [LISTREPLACE]list
+    [ADDLISTONE]sort:list
+    [INTEGERS]Integer
+    [FLOATS]float
+    [VECTORS]vector
+    [ROTATIONS]rotation
+
+    [MANYPRESETS]string;list;integer;float;vector;rotation
+
+    [MANYLISTS]sort:integer;string;integer
+
+If you were adapting this to your script you would need to 
+decide on the TAG names of the preset lines and which variables 
+would be attached to which tags. See the NNP Help notecard/file
+for further details.  The example preset lines for this are 
+
+ (11)   ![LOADING]1
+ (22)   [ADDLISTONE]A:entry 1
+ (20)   [ADDLISTONE]B:entry 2
+ (14)   [ADDLISTONE]C:entry 3
+ (17)   [FLOATS]234.72567
+ (12)   [INTEGERS]42
+ (35)   [LISTREPLACE]1:one,two, three
+ (25)   [MANYLISTS]01:4;Fred;100
+ (25)   [MANYLISTS]02:88;Bill;45
+ (28)   [MANYLISTS]03:100;Daisy;120
+ (24)   [MANYLISTS]40:1;Dana;15
+ (26)   [MANYLISTS]51:11;Laura;80
+ (56)   [MANYPRESETS]Template;4,88,03,40,51;4123;21.745;1,1,1;3,5,2,1
+ (19)   [ROTATIONS]3,5,10,1
+ (23)   [STRING]A simple String
+ (27)   [STRINGADD]1:Hello, this is
+ (28)   [STRINGADD]2:some added text
+ (38)   [STRINGADD]3:which has no line breaks.
+ (33)   [STRINGADDL]100:Hello, this is...
+ (27)   [STRINGADDL]1: ...a string.
+ (34)   [STRINGADDL]2:some added text with
+ (42)   [STRINGADDL]99:line breaks & which goes...
+ (22)   [VECTORS]23.5,79.12,23
+ (10)   ~[LOADING]0
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+NNP OpenSim Presets System © 2025 by Laura Ess is licensed 
+under CC BY-SA 4.0. To view a copy of this license, visit 
+https://creativecommons.org/licenses/by-sa/4.0/. 

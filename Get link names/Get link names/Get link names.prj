@@ -1,0 +1,6 @@
+<Project name="Get link names" guid="62C8EC65-C405-407C-A97E-50D133A7DC33">
+	<Object name="Object" guid="36454EB3-D600-48A4-892E-E43691BC756B" active="true">
+		<Script name="Get link names.lsl" guid="9B6B955A-21E0-4FAF-A000-4A9466D34574">
+		</Script>
+	</Object>
+</Project>

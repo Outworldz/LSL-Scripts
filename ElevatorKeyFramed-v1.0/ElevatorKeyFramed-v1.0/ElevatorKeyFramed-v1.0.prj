@@ -1,0 +1,8 @@
+<Project name="ElevatorKeyFramed-v1.0" guid="AFC223EC-3894-4FE1-937A-4B3B18D8070F">
+	<Object name="Object" guid="5F2F29E8-D91A-4F9A-9E12-CC3C8A346587" active="true">
+		<Script name="ElevatorKeyFramed-v1.0.lsl" guid="6EC5BE65-C5A1-4A40-B1A1-A450BC9C9F47">
+		</Script>
+		<Notecard name="LICENSE.txt" guid="674F80A6-9144-40C3-A256-171F3BDFAE5B">
+		</Notecard>
+	</Object>
+</Project>

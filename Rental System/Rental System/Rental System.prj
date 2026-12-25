@@ -1,0 +1,10 @@
+<Project name="Rental System" guid="84F125D1-9DB7-49FD-AD7F-6595259F1A6B">
+	<Object name="Object" guid="2FB4F883-520A-46CF-84F2-B36DC514D346" active="true">
+		<Script name="LD Rental Board Engine.lsl" guid="51654360-71F3-4B8E-B448-93D03AD647FA">
+		</Script>
+		<Script name="Luxuria Domus Rental Server.lsl" guid="B1F03AC6-AE82-4187-AB27-B186520B6E72">
+		</Script>
+		<Script name="Sign Changer Script.lsl" guid="B37A253C-4BAA-4B5C-9CE6-1CB8CFBE4549">
+		</Script>
+	</Object>
+</Project>

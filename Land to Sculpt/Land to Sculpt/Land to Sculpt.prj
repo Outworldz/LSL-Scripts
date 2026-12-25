@@ -1,0 +1,6 @@
+<Project name="Land to Sculpt" guid="092B8E96-B5D8-4DD4-B073-E0F3A65BC912">
+	<Object name="Object" guid="D4771D96-AE3B-434C-AD17-E46DC51556C5" active="true">
+		<Script name="Land to Sculpt.lsl" guid="B7DF9BCF-2C90-4D39-BDCD-4491EA1AB6A2">
+		</Script>
+	</Object>
+</Project>

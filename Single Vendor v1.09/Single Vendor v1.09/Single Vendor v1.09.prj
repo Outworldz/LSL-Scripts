@@ -1,0 +1,8 @@
+<Project name="Single Vendor v1.09" guid="C16EA6F7-4B3D-4716-A417-ED33D1E54AAE">
+	<Object name="Object" guid="38576D9A-5BBC-4C33-AE41-6852FA6F2ADF" active="true">
+		<Notecard name="Config.txt" guid="8ED9AD9D-D39C-42DA-8B0E-741077A68037">
+		</Notecard>
+		<Script name="Vendor Engine v1.09.lsl" guid="2061E03A-9FAD-434D-8207-55A241A8E7DB">
+		</Script>
+	</Object>
+</Project>

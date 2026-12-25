@@ -6,7 +6,7 @@
 // :ID:568
 // :NUM:777
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // dance
 // :CODE:

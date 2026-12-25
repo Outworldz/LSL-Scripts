@@ -4,7 +4,7 @@
 // :AUTHOR:Fred Beckhusen (Ferd Frederix)
 // :KEYWORDS:Game, conteoller
 // :REV:5.5
-// :WORLD:OpenSim, Second life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // requires oSTeleport functions to be enabled
 // :CODE:

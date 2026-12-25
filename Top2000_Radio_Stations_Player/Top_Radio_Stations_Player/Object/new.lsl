@@ -8,7 +8,7 @@
 // :ID:1130
 // :NUM:2020
 // :REV:3.0
-// :WORLD:Second Life, Opensim
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // This device will plant an entire forrest in the 0,0 to 256,256 range (can be changed).  It will plant trees at different heights in accordance with the land height level. 
 // :CODE:

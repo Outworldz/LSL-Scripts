@@ -8,7 +8,7 @@
 // :ID:1122
 // :NUM:1972
 // :REV:1.0
-// :WORLD:Second Life, Opensim
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // Script for displaying a choice of Windlight settings.
 // :CODE:

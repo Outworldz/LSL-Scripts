@@ -8,7 +8,7 @@
 // :ID:1106
 // :NUM:1894
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // An attempt at making Thingspeak charts in SL
 // :CODE:

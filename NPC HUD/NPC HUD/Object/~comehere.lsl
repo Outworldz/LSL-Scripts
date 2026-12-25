@@ -6,7 +6,7 @@
 // :ID:568
 // :NUM:775
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // come here
 // :CODE:

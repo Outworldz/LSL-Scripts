@@ -6,7 +6,7 @@
 // :ID:737
 // :NUM:1007
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // Dual AO
 // :CODE:

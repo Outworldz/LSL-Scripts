@@ -7,7 +7,7 @@
 // :ID:1048
 // :NUM:1660
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // Script ot make a NPC rotate and walk in a circle
 // :CODE:

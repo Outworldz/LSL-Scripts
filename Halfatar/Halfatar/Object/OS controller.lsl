@@ -6,7 +6,7 @@
 // :ID:999
 // :NUM:1530
 // :REV:1
-// :WORLD:Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // For a half-avatar such as my Zombie and skeleton. 
 // :CODE:

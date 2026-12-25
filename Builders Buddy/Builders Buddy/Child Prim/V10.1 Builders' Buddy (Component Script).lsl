@@ -7,7 +7,7 @@
 // :ID:122
 // :NUM:185
 // :REV:10.1
-// :WORLD:Second Life, Opensim
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // This script goes in the each link set of parts. Those parts then go in the Builders Buddy Box
 // :CODE:

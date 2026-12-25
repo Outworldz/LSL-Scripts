@@ -8,7 +8,7 @@
 // :ID:1129
 // :NUM:2018
 // :REV:1.0
-// :WORLD:Second Life, OpenSim
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // This chatbot is for OpenSim Only. It only works on NPC's.
 

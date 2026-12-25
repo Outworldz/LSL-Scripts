@@ -8,7 +8,7 @@
 // :ID:1138
 // :NUM:2030
 // :REV:2.0
-// :WORLD:Opensim, Second Life
+// :WORLD:OpenSim
 // :DESCRIPTION:
 // Paramour Stats Retriever
 // :CODE:
